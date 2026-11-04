@@ -10,6 +10,7 @@ import { defineConfig, fontProviders } from "astro/config";
 // https://astro.build/config
 export default defineConfig({
   site: "https://jonheslop.com",
+  compressHTML: true,
   vite: {
     plugins: [tailwindcss()],
   },
