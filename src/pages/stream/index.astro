@@ -20,30 +20,31 @@ stream.reduce((acc, post) => {
 
 <Layout title="Stream">
   <header class="lg:col-span-4 lg:col-start-3">
-    <h1 class="text-4xl lg:text-6xl font-semibold text-balance">Stream</h1>
-    <p class="text-lg text-white/70 max-w-xl mt-4 leading-snug text-pretty">
+    <h1 class="text-4xl font-semibold text-balance lg:text-6xl">Stream</h1>
+    <p class="mt-4 max-w-xl text-lg leading-snug text-pretty text-white/70">
       One photo a day, inspired by <a
         class="underline underline-offset-2"
         href="https://retro.app/u/jonheslop">retro.app</a
       >’s weekly layout. There is an <a
-        class="underline underline-offset-2 text-white/70 hover:text-white transition-colors duration-200"
+        class="text-white/70 underline underline-offset-2 transition-colors duration-200 hover:text-white"
         href="/stream/feed.xml">RSS feed</a
       >.
     </p>
   </header>
-  <aside class="lg:col-span-6 self-end">
+  <aside class="self-end lg:col-span-6">
     <ul class="flex gap-8 sm:justify-end">
       <li>
-        <strong class="block font-bold text-3xl leading-none">
+        <strong class="block text-3xl leading-none font-bold">
           {totalPhotos}
         </strong>
         <span class="text-base">photos</span>
       </li>
 
       {
+        
         Object.entries(cameraCounts).map(([camera, count]) => (
           <li>
-            <strong class="block font-bold text-3xl leading-none">
+            <strong class="block text-3xl leading-none font-bold">
               {count}
             </strong>
             <span class="text-base">{camera}</span>
@@ -53,7 +54,7 @@ stream.reduce((acc, post) => {
     </ul>
   </aside>
   <ul
-    class="grid grid-cols-2 sm:grid-cols-subgrid sm:col-span-2 lg:col-span-12 gap-2 sm:gap-4 lg:gap-8"
+    class="grid grid-cols-2 gap-2 sm:col-span-2 sm:grid-cols-subgrid sm:gap-4 lg:col-span-12 lg:gap-8"
   >
     <StreamList posts={stream} />
   </ul>

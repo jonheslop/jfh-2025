@@ -18,44 +18,44 @@ const since = new Date(user.registered.unixtime * 1000).toLocaleDateString(
 
 <Layout title="Listening">
   <header class="sm:col-span-2 lg:col-span-4 lg:col-start-3">
-    <h1 class="text-4xl lg:text-6xl font-semibold text-balance">Listening</h1>
-    <p class="text-lg text-white/70 max-w-xl mt-4 leading-snug text-pretty">
+    <h1 class="text-4xl font-semibold text-balance lg:text-6xl">Listening</h1>
+    <p class="mt-4 max-w-xl text-lg leading-snug text-pretty text-white/70">
       What I’ve been listening to recently, all data comes from my <a
-        class="underline underline-offset-2 text-white/70 hover:text-white transition-colors duration-200"
+        class="text-white/70 underline underline-offset-2 transition-colors duration-200 hover:text-white"
         href="https://last.fm/user/jonheslop">last.fm</a
       > profile.
     </p>
   </header>
-  <aside class="sm:col-span-2 lg:col-span-6 self-end">
+  <aside class="self-end sm:col-span-2 lg:col-span-6">
     <h5
-      class="text-sm uppercase font-semibold mb-2 text-white/70 lg:text-right"
+      class="mb-2 text-sm font-semibold text-white/70 uppercase lg:text-right"
     >
       <abbr
         class="underline decoration-dotted underline-offset-2"
         title={`Since ${since}`}>All time stats</abbr
       >
     </h5>
-    <ul class="flex flex-wrap gap-4 lg:gap-x-8 lg:justify-end">
+    <ul class="flex flex-wrap gap-4 lg:justify-end lg:gap-x-8">
       <li>
-        <strong class="block font-bold text-2xl sm:text-3xl leading-none"
+        <strong class="block text-2xl leading-none font-bold sm:text-3xl"
           >{formatNumber(user.artist_count)}</strong
         >
         <span class="text-base">Artists</span>
       </li>
       <li>
-        <strong class="block font-bold text-2xl sm:text-3xl leading-none"
+        <strong class="block text-2xl leading-none font-bold sm:text-3xl"
           >{formatNumber(user.album_count)}</strong
         >
         <span class="text-base">Albums</span>
       </li>
       <li>
-        <strong class="block font-bold text-2xl sm:text-3xl leading-none"
+        <strong class="block text-2xl leading-none font-bold sm:text-3xl"
           >{formatNumber(user.track_count)}</strong
         >
         <span class="text-base">Tracks</span>
       </li>
       <li>
-        <strong class="block font-bold text-2xl sm:text-3xl leading-none"
+        <strong class="block text-2xl leading-none font-bold sm:text-3xl"
           >{formatNumber(user.playcount)}</strong
         >
         <span class="text-base">Plays</span>
@@ -63,62 +63,62 @@ const since = new Date(user.registered.unixtime * 1000).toLocaleDateString(
     </ul>
   </aside>
   <div
-    class="sm:col-span-2 lg:col-span-10 lg:col-start-3 grid sm:grid-cols-2 lg:grid-cols-10 gap-x-8"
+    class="grid gap-x-8 sm:col-span-2 sm:grid-cols-2 lg:col-span-10 lg:col-start-3 lg:grid-cols-10"
   >
     <div class="lg:col-span-2">
-      <h5 class="text-sm uppercase font-semibold mb-2 text-white/70">
+      <h5 class="mb-2 text-sm font-semibold text-white/70 uppercase">
         Last played track
       </h5>
       <NowPlaying server:defer>
         <div slot="fallback">
           <div
-            class="aspect-square bg-white/20 border-2 rounded-xs mix-blend-luminosity hover:mix-blend-normal"
+            class="aspect-square rounded-xs border-2 bg-white/20 mix-blend-luminosity hover:mix-blend-normal"
           >
           </div>
-          <p class="text-sm mt-1">Fetching track...</p>
+          <p class="mt-1 text-sm">Fetching track...</p>
         </div>
       </NowPlaying>
     </div>
-    <div class="lg:col-start-3 lg:col-span-6 my-16 sm:mt-0 lg:my-0">
+    <div class="my-16 sm:mt-0 lg:col-span-6 lg:col-start-3 lg:my-0">
       <h5
-        class="text-sm uppercase font-semibold mb-2 col-span-full text-white/70"
+        class="col-span-full mb-2 text-sm font-semibold text-white/70 uppercase"
       >
         Top albums this month
       </h5>
-      <div class="grid grid-cols-3 gap-x-4 lg:gap-x-8 lg:mt-0">
+      <div class="grid grid-cols-3 gap-x-4 lg:mt-0 lg:gap-x-8">
         <TopAlbums server:defer>
           <div
-            slot="fallback"
             class="col-span-3 grid grid-cols-3 gap-x-4 lg:gap-x-8"
+            slot="fallback"
           >
             <div class="w-full">
               <div
-                class="aspect-square bg-white/20 border-2 rounded-xs mix-blend-luminosity hover:mix-blend-normal"
+                class="aspect-square rounded-xs border-2 bg-white/20 mix-blend-luminosity hover:mix-blend-normal"
               >
               </div>
-              <p class="text-sm mt-1">Fetching album...</p>
+              <p class="mt-1 text-sm">Fetching album...</p>
             </div>
             <div class="w-full">
               <div
-                class="aspect-square bg-white/20 border-2 rounded-xs mix-blend-luminosity hover:mix-blend-normal"
+                class="aspect-square rounded-xs border-2 bg-white/20 mix-blend-luminosity hover:mix-blend-normal"
               >
               </div>
-              <p class="text-sm mt-1">Fetching album...</p>
+              <p class="mt-1 text-sm">Fetching album...</p>
             </div>
             <div class="w-full">
               <div
-                class="aspect-square bg-white/20 border-2 rounded-xs mix-blend-luminosity hover:mix-blend-normal"
+                class="aspect-square rounded-xs border-2 bg-white/20 mix-blend-luminosity hover:mix-blend-normal"
               >
               </div>
-              <p class="text-sm mt-1">Fetching album...</p>
+              <p class="mt-1 text-sm">Fetching album...</p>
             </div>
           </div>
         </TopAlbums>
       </div>
     </div>
-    <div class="my-16 sm:mt-0 lg:my-0 sm:col-span-2">
+    <div class="my-16 sm:col-span-2 sm:mt-0 lg:my-0">
       <h5
-        class="text-sm uppercase font-semibold mb-2 col-span-full text-white/70"
+        class="col-span-full mb-2 text-sm font-semibold text-white/70 uppercase"
       >
         Top artists this month
       </h5>

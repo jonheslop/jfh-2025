@@ -35,35 +35,36 @@ if (preview) {
 ---
 
 {
+  
   postsToShow.map((post) => {
     const photo = post.data.photo;
     const aspectRatio = photo ? photo.width / photo.height : 0;
     return (
       <li
-        class={clsx("relative text-sm lg:col-span-2 self-end", {
+        class={clsx("relative self-end text-sm lg:col-span-2", {
           "col-span-2 lg:col-span-4": aspectRatio > 1,
         })}
       >
         <a
-          class="group self-stretch object-cover w-full h-full"
+          class="group size-full self-stretch object-cover"
           href={`/stream/${post.id}/`}
         >
           {photo && (
             <img
               alt={post.body}
               class={clsx("rounded-xs border-4", {
-                "self-stretch object-cover w-full h-full": aspectRatio > 1,
+                "size-full self-stretch object-cover": aspectRatio > 1,
               })}
               src={`https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/${photo.id}/medium`}
             />
           )}
           {!photo && (
-            <div class="bg-neutral-900/20 aspect-3/4 flex justify-center items-center rounded-xs border-4 font-bold">
+            <div class="flex aspect-3/4 items-center justify-center rounded-xs border-4 bg-neutral-900/20 font-bold">
               NO PHOTO
             </div>
           )}
 
-          <p class="opacity-0 group-hover:opacity-100 transition-opacity absolute -bottom-6 right-0 text-white/70 mt-2">
+          <p class="absolute right-0 -bottom-6 mt-2 text-white/70 opacity-0 transition-opacity group-hover:opacity-100">
             {parseDateFromId(post.id).toLocaleDateString("en-GB", dateOptions)}
           </p>
         </a>

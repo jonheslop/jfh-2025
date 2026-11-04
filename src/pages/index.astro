@@ -25,48 +25,48 @@ const lastSevenDays = sortStreamByDate(await getCollection("stream")).slice(
 
 <Layout title="Hello">
 
-  {!isLinkOlderThan30days && <div class="sm:col-span-2 lg:col-start-3 lg:col-span-6 lg:row-start-1">
+  {!isLinkOlderThan30days && <div class="sm:col-span-2 lg:col-span-6 lg:col-start-3 lg:row-start-1">
     <h1
-      class="col-span-full lg:col-start-3 text-sm uppercase font-semibold text-white/70 mb-4"
+      class="col-span-full mb-4 text-sm font-semibold text-white/70 uppercase lg:col-start-3"
     >
       Most recent link
     </h1>
     <ul>
       <LinkItem link={mostRecentLink} />
-      <a href="/links" class="block text-white/70 hover mt-2">
+      <a class="hover mt-2 block text-white/70" href="/links" >
         See all links &raquo;
       </a>
     </ul>
   </div>}
 
-  <section class="lg:col-span-6 xl:col-span-4 xl:col-start-3 lg:row-start-2">
-    <h1 class="text-sm uppercase font-semibold mb-4 text-white/70">
+  <section class="lg:col-span-6 lg:row-start-2 xl:col-span-4 xl:col-start-3">
+    <h1 class="mb-4 text-sm font-semibold text-white/70 uppercase">
       Recent posts
     </h1>
     <LatestPost type="posts" />
-    <PostList type="posts" recent={true} />
+    <PostList recent={true} type="posts" />
   </section>
 
-  <section class="lg:col-span-6 xl:col-span-4 xl:col-start-9 lg:row-start-2 flex flex-col">
-    <h1 class="text-sm uppercase font-semibold mb-4 text-white/70">
+  <section class="flex flex-col lg:col-span-6 lg:row-start-2 xl:col-span-4 xl:col-start-9">
+    <h1 class="mb-4 text-sm font-semibold text-white/70 uppercase">
       Recent photo posts
     </h1>
     <LatestPost type="photos" />
-    <PostList type="photos" recent={true} />
+    <PostList recent={true} type="photos" />
   </section>
 
   <ul
-    class="grid grid-cols-2 sm:grid-cols-subgrid sm:col-span-2 lg:col-span-12 lg:row-start-3 gap-2 sm:gap-4 lg:gap-8"
+    class="grid grid-cols-2 gap-2 sm:col-span-2 sm:grid-cols-subgrid sm:gap-4 lg:col-span-12 lg:row-start-3 lg:gap-8"
   >
     <h1
-      class="col-span-full lg:col-start-3 text-sm uppercase font-semibold text-white/70"
+      class="col-span-full text-sm font-semibold text-white/70 uppercase lg:col-start-3"
     >
       Photo stream
     </h1>
     <StreamList posts={lastSevenDays} preview={true} />
     <a
+      class="col-span-full mt-2 block text-white/70 lg:col-start-3"
       href="/stream"
-      class="col-span-full lg:col-start-3 block text-white/70 mt-2"
     >
       See the full stream &raquo;
     </a>

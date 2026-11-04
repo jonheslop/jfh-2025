@@ -11,29 +11,30 @@ const photos = (await getCollection("photos")).sort(
 <Layout title="Photographs">
   <section class="sm:col-span-2 lg:col-span-10 lg:col-start-3 lg:row-start-2">
     <h1 class="text-[12vw] font-semibold">Photographs</h1>
-    <ul class="grid md:grid-cols-2 gap-8">
+    <ul class="grid gap-8 md:grid-cols-2">
       {
+        
         photos.map((post) => (
           <li class="text-lg">
             <a
-              class="relative block group hover:bg-white/10 transition-colors"
+              class="group relative block transition-colors hover:bg-white/10"
               href={`/photos/${post.id}/`}
             >
               {post.data.coverImage && (
                 <img
                   alt={post.data.title}
-                  class="border-4 rounded-xs mix-blend-luminosity group-hover:mix-blend-normal"
+                  class="rounded-xs border-4 mix-blend-luminosity group-hover:mix-blend-normal"
                   height={post.data.coverImage.height}
                   src={`https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/${post.data.coverImage.id}/medium`}
                   width={post.data.coverImage.width}
                 />
               )}
-              <div class="absolute inset-1 bg-linear-to-b via-30% to-neutral-900/30 z-0 from-transparent" />
-              <div class="absolute left-4 right-4 bottom-4 lg:left-8 lg:right-8 lg:bottom-8">
-                <h2 class="text-2xl xl:text-4xl text-white font-semibold group-hover:underline text-balance">
+              <div class="absolute inset-1 z-0 bg-linear-to-b from-transparent via-30% to-neutral-900/30" />
+              <div class="absolute inset-x-4 bottom-4 lg:inset-x-8 lg:bottom-8">
+                <h2 class="text-2xl font-semibold text-balance text-white group-hover:underline xl:text-4xl">
                   {post.data.title}
                 </h2>
-                <h4 class="text-xl text-white/70 ml-auto">
+                <h4 class="ml-auto text-xl text-white/70">
                   {new Date(post.data.date).toLocaleDateString(
                     "en-GB",
                     dateOptions,

@@ -16,19 +16,19 @@ const { Content } = await render(link);
 ---
 
 <li
-  class="border-white/20 border-b py-6 lg:py-3"
+  class="border-b border-white/20 py-6 lg:py-3"
 >
     <header class="flex gap-6">
       <h2
-        class="text-lg font-bold leading-snug underline underline-offset-2 text-balance"
+        class="text-lg leading-snug font-bold text-balance underline underline-offset-2"
       >
         <a href={data.url}>
           {data.title}
         </a>
       </h2>
       <a
+        class="ml-auto shrink-0 text-lg leading-snug text-white/70 underline-offset-2 hover:underline"
         href={`/links/${id}`}
-        class="text-white/70 ml-auto shrink-0 text-lg leading-snug hover:underline underline-offset-2"
       >
         <span class="hidden sm:block">
           {data.date.toLocaleDateString("en-GB", dateOptions)}
@@ -38,14 +38,15 @@ const { Content } = await render(link);
         </span>
       </a>
     </header>
-    <p class="text-sm leading-snug mt-1">
-      <a href={data.url} class="text-white/50 hover:text-white transition-colors">
+    <p class="mt-1 text-sm leading-snug">
+      <a class="text-white/50 transition-colors hover:text-white" href={data.url} >
         {prettifyUrl(data.url)}
       </a>
     </p>
     {
+      
       body && (
-        <div class="text-white text-base leading-snug mt-2 max-w-lg text-pretty mb-3 prose">
+        <div class="prose mt-2 mb-3 max-w-lg text-base leading-snug text-pretty text-white">
           <Content />
         </div>
       )
@@ -53,9 +54,10 @@ const { Content } = await render(link);
   <footer class="flex justify-between lg:items-center">
     <div>
       {
+        
         data.tags.map((tag) => (
           <a
-            class="text-white/70 border px-2 pt-1 pb-1.5 rounded-full text-sm mr-2 mb-2 leading-none inline-flex items-center hover:bg-white hover:text-fenix-red border-white/70"
+            class="mr-2 mb-2 inline-flex items-center rounded-full border border-white/70 px-2 pt-1 pb-1.5 text-sm leading-none text-white/70 hover:bg-white hover:text-fenix-red"
             href={`/links/tagged/${encodeURIComponent(tag.trim())}`}
           >
             {tag}
@@ -64,8 +66,9 @@ const { Content } = await render(link);
       }
     </div>
     {
+      
       data.via && (
-        <div class="text-white/70 flex gap-1 prose mb-2 shrink-0">
+        <div class="prose mb-2 flex shrink-0 gap-1 text-white/70">
           <p>via</p> <div set:html={parser.render(data.via)} />
         </div>
       )

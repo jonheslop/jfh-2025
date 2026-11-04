@@ -10,14 +10,14 @@ const { image, name, artist, album, url } = tracks.recenttracks.track[0];
 
 <div class="grid grid-cols-2 gap-4 lg:grid-cols-1 lg:gap-0">
   <Image
-    src={image[3]["#text"]}
     alt={name}
-    width={300}
+    class="rounded-xs border-2 mix-blend-luminosity hover:mix-blend-normal"
     height={300}
-    class="border-2 rounded-xs mix-blend-luminosity hover:mix-blend-normal"
+    src={image[3]["#text"]}
+    width={300}
   />
-  <div class="text-balance flex flex-col leading-tight gap-1.5 text-sm mt-1.5">
-    <a href={url} class="block italic link">{name}</a>
+  <div class="mt-1.5 flex flex-col gap-1.5 text-sm leading-tight text-balance">
+    <a class="link block italic" href={url} >{name}</a>
     <span class="block">{album["#text"]}</span>
     {artist["#text"]}
   </div>

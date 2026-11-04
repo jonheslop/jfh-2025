@@ -29,28 +29,29 @@ const arrangedImages = arrangeImagesInGrid(imageData);
 
 <Layout title={post.data.title}>
   <article
-    class="sm:col-span-2 lg:col-span-10 lg:col-start-3 lg:row-start-2 mb-64"
+    class="mb-64 sm:col-span-2 lg:col-span-10 lg:col-start-3 lg:row-start-2"
   >
     <header class="mb-8">
-      <h1 class="text-4xl lg:text-6xl font-semibold">{post.data.title}</h1>
-      <h2 class="text-lg lg:text-xl text-white/70 mb-8">
+      <h1 class="text-4xl font-semibold lg:text-6xl">{post.data.title}</h1>
+      <h2 class="mb-8 text-lg text-white/70 lg:text-xl">
         {post.data.description}
       </h2>
       <h3 class="mt-8 text-white/70">
         {new Date(post.data.date).toLocaleDateString("en-GB", dateOptions)}
       </h3>
     </header>
-    <div class="prose text-lg lg:text-xl mb-8 text-pretty">
+    <div class="prose mb-8 text-lg text-pretty lg:text-xl">
       <Content />
     </div>
     {
+      
       post.data.photos !== undefined && (
-        <div class="md:col-start-2 md:col-span-3 w-full relative grid grid-cols-6 items-start bg-white p-0.5 sm:p-1 md:p-2 xl:p-4 gap-0.5 sm:gap-1 md:gap-2 xl:gap-4 rounded-xs">
+        <div class="relative grid w-full grid-cols-6 items-start gap-0.5 rounded-xs bg-white p-0.5 sm:gap-1 sm:p-1 md:col-span-3 md:col-start-2 md:gap-2 md:p-2 xl:gap-4 xl:p-4">
           {arrangedImages.map((imageData) => (
             <img
               alt=""
               class={clsx(
-                "self-stretch object-cover rounded-xs w-full h-full",
+                "size-full self-stretch rounded-xs object-cover",
                 {
                   "col-span-6": imageData.colSpan === 6,
                   "col-span-4": imageData.colSpan === 4,

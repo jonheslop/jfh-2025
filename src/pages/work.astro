@@ -8,20 +8,21 @@ const jobs = allJobs.sort((a, b) => b.data.order - a.data.order);
 
 <Layout title="Work">
   <article
-    class="sm:col-span-2 lg:col-span-6 lg:col-start-3 lg:row-start-2 self-center mb-64"
+    class="mb-64 self-center sm:col-span-2 lg:col-span-6 lg:col-start-3 lg:row-start-2"
   >
     <header class="mb-16">
-      <h1 class="text-4xl lg:text-6xl font-semibold text-balance">Work</h1>
+      <h1 class="text-4xl font-semibold text-balance lg:text-6xl">Work</h1>
     </header>
     {
+      
       jobs.map((job) => (
         <article class="mb-20">
-          <header class="flex gap-4 mb-2">
+          <header class="mb-2 flex gap-4">
             <figure class="flex shrink-0 gap-2">
               {job.data.logos.map((logo) => (
                 <img
                   alt={logo.alt}
-                  class={`mix-blend-luminosity hover:mix-blend-normal p-2 rounded-sm size-20 object-contain border ${logo.bgColor === "white" ? "border-black/20" : "border-white/20"}`}
+                  class={`size-20 rounded-sm border object-contain p-2 mix-blend-luminosity hover:mix-blend-normal ${logo.bgColor === "white" ? "border-black/20" : "border-white/20"}`}
                   height={logo.height}
                   src={logo.src}
                   style={`background-color: ${logo.bgColor || "transparent"}`}
@@ -30,10 +31,10 @@ const jobs = allJobs.sort((a, b) => b.data.order - a.data.order);
               ))}
             </figure>
             <div>
-              <h2 class="text-2xl lg:text-3xl leading-none font-semibold text-balance">
+              <h2 class="text-2xl leading-none font-semibold text-balance lg:text-3xl">
                 {job.data.company}
               </h2>
-              <h3 class="text-lg leading-none text-balance my-1">
+              <h3 class="my-1 text-lg leading-none text-balance">
                 {job.data.role}
               </h3>
               <h4 class="text-sm text-white/70">{job.data.period}</h4>
@@ -44,7 +45,7 @@ const jobs = allJobs.sort((a, b) => b.data.order - a.data.order);
           </div>
           {job.data.blogPosts?.length && (
             <div>
-              <h4 class="text-sm uppercase font-semibold mt-4 text-white/70">
+              <h4 class="mt-4 text-sm font-semibold text-white/70 uppercase">
                 Blog posts
               </h4>
               <ul class="text-sm">

@@ -6,26 +6,26 @@ import Layout from "../components/Layout.astro";
 
 <Layout title="My setup">
   <article
-    class="sm:col-span-2 lg:col-span-10 2xl:col-span-8 lg:col-start-3 2xl:col-start-3 lg:row-start-2 self-center mb-64"
+    class="mb-64 self-center sm:col-span-2 lg:col-span-10 lg:col-start-3 lg:row-start-2 2xl:col-span-8 2xl:col-start-3"
   >
     <header class="mb-8">
-      <h1 class="text-4xl lg:text-6xl font-semibold text-balance">My setup</h1>
+      <h1 class="text-4xl font-semibold text-balance lg:text-6xl">My setup</h1>
     </header>
     <div class="prose text-lg lg:text-xl">
       <p>The hardware and software I use for work and personal projects.</p>
     </div>
 
-    <figure class="border-4 rounded-xs mt-8">
+    <figure class="mt-8 rounded-xs border-4">
       <Image
-      loading="eager"
-        src={desk}
         alt="Jon Heslop in his house"
         class="mix-blend-luminosity hover:mix-blend-normal"
-        widths={[400, 640, 1200, desk.width]}
+      loading="eager"
         sizes={`(max-width: 640px) 100vw, (max-width: 1024px) 66vw, 50vw`}
+        src={desk}
+        widths={[400, 640, 1200, desk.width]}
       />
       <figcaption
-        class="text-xs text-black/70 pt-2 p-1 bg-white/90 uppercase-forms text-balance"
+        class="uppercase-forms bg-white/90 p-1 pt-2 text-xs text-balance text-black/70"
       >
         My desk (and Maude), 31/10/25 — Fujifilm X-Pro3, Fujinon XF 16mm ƒ/1.4 R
         WR
@@ -33,25 +33,25 @@ import Layout from "../components/Layout.astro";
     </figure>
 
     <div
-      class="prose prose-no-decimal-list grid grid-cols-3 lg:grid-cols-8 gap-x-8 text-sm xl:text-base"
+      class="prose prose-no-decimal-list grid grid-cols-3 gap-x-8 text-sm lg:grid-cols-8 xl:text-base"
     >
-      <div class="col-span-3 lg:col-span-4 row-span-2">
-        <h2 class="uppercase text-sm! mb-2! text-white/70">Hardware</h2>
+      <div class="col-span-3 row-span-2 lg:col-span-4">
+        <h2 class="mb-2! text-sm! text-white/70 uppercase">Hardware</h2>
         <ul>
           <li>MacBook Pro 16" M4 – 48GB RAM, 500GB SSD</li>
           <li>Viewsonic 27" display (VP2785-4K)</li>
           <li>
-            <a target="_blank" href="https://olkb.com/collections/planck/EOTW"
+            <a href="https://olkb.com/collections/planck/EOTW" target="_blank" 
               >OLKB Planck EOTW</a
             >, keyboard with <a
-              target="_blank"
               href="https://matrixzj.github.io/docs/sa-keycaps/DreamEater/"
+              target="_blank"
               >SA DreamEater</a
             > key caps and Gateron Brown switches
           </li>
           <li>Apple Magic Trackpad</li>
           <li>
-            <a target="_blank" href="https://opalcamera.com/opal-c1"
+            <a href="https://opalcamera.com/opal-c1" target="_blank" 
               >Opal C1 webcam</a
             >
           </li>
@@ -69,8 +69,8 @@ import Layout from "../components/Layout.astro";
           <li>Anglepoise 1227 lamp</li>
           <li>
             Vitra <a
-              target="_blank"
               href="https://www.vitra.com/en-gb/product/details/hal-re-armchair-studio"
+              target="_blank"
               >HAL RE Armchair Studio</a
             > chair
           </li>
@@ -82,7 +82,7 @@ import Layout from "../components/Layout.astro";
         </ul>
       </div>
       <div class="col-span-3">
-        <h2 class="uppercase text-sm! mb-2! text-white/70">Software</h2>
+        <h2 class="mb-2! text-sm! text-white/70 uppercase">Software</h2>
         <ul class="columns-3 gap-8">
           <li><a href="https://www.firefox.com">Firefox</a></li>
           <li><a href="https://www.zed.dev">Zed editor</a></li>
@@ -99,7 +99,7 @@ import Layout from "../components/Layout.astro";
         </ul>
       </div>
       <div class="col-span-1">
-        <h2 class="uppercase text-sm! mb-2! text-white/70">Services</h2>
+        <h2 class="mb-2! text-sm! text-white/70 uppercase">Services</h2>
         <ul>
           <li><a href="https://hey.com">HEY email</a></li>
           <li><a href="https://cloudflare.com">Cloudflare</a></li>
@@ -108,7 +108,7 @@ import Layout from "../components/Layout.astro";
         </ul>
       </div>
       <div class="col-span-2 lg:col-span-4">
-        <h2 class="uppercase text-sm! mb-2! text-white/70 lg:mt-6!">Audio</h2>
+        <h2 class="mb-2! text-sm! text-white/70 uppercase lg:mt-6!">Audio</h2>
         <ul>
           <li>Marantz PM6005 amplifier</li>
           <li>Monitor Audio Silver RS-1 speakers</li>

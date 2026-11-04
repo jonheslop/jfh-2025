@@ -9,14 +9,15 @@ const { src, alt, title } = Astro.props;
 ---
 
 {
+  
   title ? (
-    <figure class="border-4 rounded-xs my-8 w-fit max-w-full">
-      <img src={src} alt={alt} class="m-0! rounded-none! border-none!" />
-      <figcaption class="text-xs text-black/70 pt-2 p-1 bg-white/90 uppercase-forms text-balance contain-inline-size">
+    <figure class="my-8 w-fit max-w-full rounded-xs border-4">
+      <img alt={alt} class="m-0! rounded-none! border-none!" src={src} />
+      <figcaption class="uppercase-forms bg-white/90 p-1 pt-2 text-xs text-balance text-black/70 contain-inline-size">
         {alt}
       </figcaption>
     </figure>
   ) : (
-    <img src={src} alt={alt} />
+    <img alt={alt} src={src} />
   )
 }

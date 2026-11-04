@@ -31,7 +31,7 @@ const aspectRatio = photo ? photo.width / photo.height : null;
 <Layout
   title={`Stream - ${parseDateFromId(post.id).toLocaleDateString("en-GB", dateOptions)}`}
 >
-  <article class="grid grid-cols-subgrid lg:col-span-10 gap-8">
+  <article class="grid grid-cols-subgrid gap-8 lg:col-span-10">
     <div
       class={clsx({
         "lg:order-2 lg:col-span-4": !aspectRatio || aspectRatio < 1,
@@ -44,16 +44,17 @@ const aspectRatio = photo ? photo.width / photo.height : null;
         </h1>
         {post.data.camera && <h5 class="text-white/70">{post.data.camera}</h5>}
       </header>
-      <div class="prose text-lg lg:text-xl text-pretty mt-8">
+      <div class="prose mt-8 text-lg text-pretty lg:text-xl">
         <Content />
       </div>
     </div>
     {
+      
       photo && (
         <figure
           class={clsx({
-            "lg:order-1 lg:col-start-2 lg:col-span-5": aspectRatio && aspectRatio < 1,
-            "lg:col-span-10 col-start-2": aspectRatio && aspectRatio > 1,
+            "lg:order-1 lg:col-span-5 lg:col-start-2": aspectRatio && aspectRatio < 1,
+            "col-start-2 lg:col-span-10": aspectRatio && aspectRatio > 1,
           })}
         >
           <a
@@ -61,7 +62,7 @@ const aspectRatio = photo ? photo.width / photo.height : null;
           >
             <img
               alt=""
-              class="border-4 rounded-xs"
+              class="rounded-xs border-4"
               src={`https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/${photo.id}/large`}
             />
           </a>
@@ -69,11 +70,12 @@ const aspectRatio = photo ? photo.width / photo.height : null;
       )
     }
   </article>
-  <nav class="flex gap-2 col-span-2 leading-tight mt-1">
+  <nav class="col-span-2 mt-1 flex gap-2 leading-tight">
     {
+      
       newer && (
         <a
-          class="text-white/70 hover:text-white transition-colors duration-200"
+          class="text-white/70 transition-colors duration-200 hover:text-white"
           href={`/stream/${newer.id}`}
           rel="next"
         >
@@ -86,9 +88,10 @@ const aspectRatio = photo ? photo.width / photo.height : null;
     {newer && older && <span class="text-white/70">|</span>}
 
     {
+      
       older && (
         <a
-          class=" text-white/70 hover:text-white transition-colors duration-200"
+          class="text-white/70 transition-colors duration-200 hover:text-white"
           href={`/stream/${older.id}`}
           rel="prev"
         >

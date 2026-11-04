@@ -13,16 +13,16 @@ const links = allLinks.sort((a, b) => {
 
 <Layout title="Links">
   <header class="sm:col-span-2 lg:col-span-10 lg:col-start-3">
-    <h1 class="text-4xl lg:text-6xl font-semibold text-balance">Links</h1>
-    <p class="text-lg text-white/70 max-w-xl mt-4 leading-snug text-pretty">
+    <h1 class="text-4xl font-semibold text-balance lg:text-6xl">Links</h1>
+    <p class="mt-4 max-w-xl text-lg leading-snug text-pretty text-white/70">
       Links to things I’ve read/watched/seen around the web, saved here for
       posterity. There is an <a
-        class="underline underline-offset-2 text-white/70 hover:text-white transition-colors duration-200"
+        class="text-white/70 underline underline-offset-2 transition-colors duration-200 hover:text-white"
         href="/links/feed.xml">RSS feed</a
       >.
     </p>
   </header>
-  <ul class="sm:col-span-2 lg:col-start-3 lg:col-span-6 space-y-12">
+  <ul class="space-y-12 sm:col-span-2 lg:col-span-6 lg:col-start-3">
     {links.map((link) => <LinkItem link={link} />)}
   </ul>
 </Layout>

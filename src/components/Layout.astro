@@ -16,39 +16,38 @@ const { title } = Astro.props;
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preload" href="/noise.svg" as="image" fetchpriority="high" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#fff" />
+    <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link as="image" fetchpriority="high" href="/noise.svg" rel="preload" />
+    <meta content="width=device-width" name="viewport" />
+    <meta content={Astro.generator} name="generator" />
+    <meta content="#fff" name="theme-color" />
     <title>{title} | Jon Heslop</title>
     <meta
-      name="description"
       content="Jon Heslop is a front end developer based in London."
+      name="description"
     />
-    <meta property="og:image" content={me.src} />
+    <meta content={me.src} property="og:image" />
     <Font cssVariable="--font-soehne" preload />
     <link
-      rel="alternate"
-      type="application/rss+xml"
-      title="jonheslop.com"
       href={new URL("feed.xml", Astro.site)}
+      rel="alternate"
+      title="jonheslop.com"
+      type="application/rss+xml"
     />
   </head>
   <body class="p-1 sm:p-2 md:p-4 dark:bg-black">
     <div
-      class="bg-fixed bg-fenix-red bg-size-[100px] lg:bg-size-[200px] rounded-xs"
+      class="rounded-xs bg-fenix-red bg-size-[100px] bg-fixed lg:bg-size-[200px]"
       style="background-image: url(/noise.svg);"
     >
       <div
-        class="font-sans antialiased
- dark:bg-neutral-950/80 text-white/90 dark:text-white/80 relative p-2 sm:p-4 lg:p-8 font-medium grid sm:grid-cols-2 lg:grid-cols-12 gap-x-8 gap-y-24 pb-32 lg:pb-64"
+        class="relative grid gap-x-8 gap-y-24 p-2 pb-32 font-sans font-medium text-white/90 antialiased sm:grid-cols-2 sm:p-4 lg:grid-cols-12 lg:p-8 lg:pb-64 dark:bg-neutral-950/80 dark:text-white/80"
       >
-        <nav role="navigation"
-          class="col-span-full row-span-full sticky top-3 lg:top-8 z-50 flex justify-between items-center"
+        <nav 
+          class="sticky top-3 z-50 col-span-full row-span-full flex items-center justify-between lg:top-8" 
         >
           <Logo />
-          <ul class="flex flex-wrap gap-x-8 gap-y-4 ml-16 justify-end">
+          <ul class="ml-16 flex flex-wrap justify-end gap-x-8 gap-y-4">
             <li><a href="/stream">Stream</a></li>
             <li><a href="/links">Links</a></li>
             <li><a href="/posts">Posts</a></li>
@@ -58,7 +57,7 @@ const { title } = Astro.props;
           </ul>
         </nav>
 
-        <main role="main" class="grid grid-cols-subgrid col-span-full gap-x-8 gap-y-24">
+        <main class="col-span-full grid grid-cols-subgrid gap-x-8 gap-y-24" >
           <slot />
         </main>
       </div>
