@@ -50,7 +50,7 @@ async function findMdxFiles(dir) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       files.push(...(await findMdxFiles(full)));
-    } else if (entry.name.endsWith(".mdx")) {
+    } else if (entry.name.endsWith(".md")) {
       files.push(full);
     }
   }

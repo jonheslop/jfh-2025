@@ -7,6 +7,7 @@ date: "2023-12-03T17:38:00.322Z"
 - We had a brilliant time though, we were there Friday to Monday staying in a Hill Shac with Jess, Jim, Graeme, Colin and Emma. It was the Fforest Winter feast on the Saturday night, really great food and loads of tasty natural wines!
 
 ![A close up of some oysters at the Fforest feast](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/JFH00489/medium)
+
 - Maude had the best time running around free for the weekend, was made even better with the addition of Morris, Colin and Emma’s dog.
 - Frosty weather this week is quite novel on the morning walks.
 - Maude’s some how sliced her paw and now has to wear a silly little boot which she hates.

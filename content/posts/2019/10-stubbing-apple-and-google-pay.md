@@ -21,7 +21,7 @@ cy.visit(`/pay`, {
     // Stub Apple Pay API (which only exists within Safari)
     win.ApplePaySession = getMockApplePayClass(
       validPaymentRequestResponse,
-      "valid@email.test"
+      "valid@email.test",
     );
   },
 });

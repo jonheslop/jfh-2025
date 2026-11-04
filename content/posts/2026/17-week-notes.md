@@ -10,7 +10,7 @@ Ok so third week note of the year... I’ve managed the regular cadence of week 
 
 Ok so this year is hurtling, we’re keeping ourselves busy between work, DIY, the allotment and trying to move house, which is getting increasingly complex. Working with solicitors is hard, slow and boring. You’d imagine they’d offer help or advice but I suppose you have to pay a lot more for that sort of thing. Anyway we plod on, I’m hoping soon have some breakthrough moment soon.
 
-Loft DIY is almost done, it’s really nice up there, we don’t plan to move up  so it’s basically now a very large and nice room to do Zwift in, it’s got a good view, you can just about see Alexandra Palace. The only job left to do is sand and oil the stairs which is going to be long.
+Loft DIY is almost done, it’s really nice up there, we don’t plan to move up so it’s basically now a very large and nice room to do Zwift in, it’s got a good view, you can just about see Alexandra Palace. The only job left to do is sand and oil the stairs which is going to be long.
 
 ## Allotment
 

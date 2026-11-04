@@ -4,18 +4,18 @@ date: 2025-04-21T07:47:12.322Z
 description: Easter week
 ---
 
-Another busy week seeing friends most evenings. 
+Another busy week seeing friends most evenings.
 
 On Monday Richard was down and we had fish and chips and went for a walk around Moylegrove. We mainly discussed politics and how this gov has been even worse than we even imagined they would be.
 
 On Wednesday we all watched the Real Madrid v. Arsenal match at the pub which was brilliant. Looking forward to getting together again for the semis with PSG.
 
-I enjoyed the first episode of the new _The Last of Us_. Horror isn’t really my bag but I can handle it in this case. I never played the second game but I don’t think that’s important really. 
+I enjoyed the first episode of the new _The Last of Us_. Horror isn’t really my bag but I can handle it in this case. I never played the second game but I don’t think that’s important really.
 
 Friday night we had dinner with James, Siân and Mandy. I played the new _Bon Iver_ album, James said he preferred the sadder sounding stuff. I love it all equally!
 
-Saturday was a day of cooking and prep, as on Monday we’ve doing a sort of pub crawl but not to pubs but to 7 friends houses. Each couple has to provide a drink and snack. We’re doing tostada’s and hibiscus margs. Bec smoked a big bit of chuck and prepared the liquor to cook it in. 
-We’re the 5th house. Expect it’s going to get rowdy. 
+Saturday was a day of cooking and prep, as on Monday we’ve doing a sort of pub crawl but not to pubs but to 7 friends houses. Each couple has to provide a drink and snack. We’re doing tostada’s and hibiscus margs. Bec smoked a big bit of chuck and prepared the liquor to cook it in.
+We’re the 5th house. Expect it’s going to get rowdy.
 
 On Sunday I cycled 80km to St. David’s. Was a beautiful day and a really nice ride. It’s very hilly here but that’s good and the roads are so quiet. When we move back to London I’m really gonna miss the riding. Spring is really starting to pop you can see all the ferns beginning to come out.
 

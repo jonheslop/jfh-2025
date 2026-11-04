@@ -113,9 +113,9 @@ for (const photo of photos) {
 
   const year = date.getFullYear();
   const day = getDayOfYear(date);
-  const mdxPath = path.join(streamBaseDir, String(year), `${day}.mdx`);
+  const mdPath = path.join(streamBaseDir, String(year), `${day}.md`);
 
-  if (fs.existsSync(mdxPath)) {
+  if (fs.existsSync(mdPath)) {
     console.log(`⚠ ${photo.id} → day ${day} already exists, skipping`);
     continue;
   }
@@ -125,9 +125,9 @@ for (const photo of photos) {
   if (camera) content += `camera: ${camera}\n`;
   content += "---\n\n";
 
-  fs.mkdirSync(path.dirname(mdxPath), { recursive: true });
-  fs.writeFileSync(mdxPath, content);
+  fs.mkdirSync(path.dirname(mdPath), { recursive: true });
+  fs.writeFileSync(mdPath, content);
   console.log(
-    `✔ ${photo.id} → day ${day} (${mdxPath})${camera ? ` [${camera}]` : ""}`,
+    `✔ ${photo.id} → day ${day} (${mdPath})${camera ? ` [${camera}]` : ""}`,
   );
 }

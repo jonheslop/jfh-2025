@@ -8,13 +8,13 @@ Still mentally recovering from the fox incident [last week](/posts/2026/34-week-
 
 ## My brother’s wedding
 
-On Wednesday we flew to Berlin for my brother’s wedding. Haven’t been there for a couple of years and was nice to be back. We stayed at the Michelberger Hotel on Warschauer Straße. It’s a little hectic around there but if you wander over the bridge into Kreuzberg it gets more chill. 
+On Wednesday we flew to Berlin for my brother’s wedding. Haven’t been there for a couple of years and was nice to be back. We stayed at the Michelberger Hotel on Warschauer Straße. It’s a little hectic around there but if you wander over the bridge into Kreuzberg it gets more chill.
 
-The rest of my fam were all in Mitte, we used Lime bikes to get over there a couple times, riding home down Karl Marx Alle is quite the trip (architecturally and historically speaking) but also a slog four days in a row. 
+The rest of my fam were all in Mitte, we used Lime bikes to get over there a couple times, riding home down Karl Marx Alle is quite the trip (architecturally and historically speaking) but also a slog four days in a row.
 
 Anyway we managed to fit some good dinners, including at [Stoke](https://www.stokeberlin.com/), a yakitori place, which was deffo a highlight. Really [fancy custom speakers](https://www.handhifi.com/) too!
 
-The wedding itself was really special, the venue was incredible, [Reethaus](https://flussbad.com/) which was right on the Spree quite far east in Köpenicker. 
+The wedding itself was really special, the venue was incredible, [Reethaus](https://flussbad.com/) which was right on the Spree quite far east in Köpenicker.
 
 It was this amazing shuttered concrete pavilion wrapped around a huge thatched tower which was the central room where the ceremony happened and then later became the dance floor. The food was also incredible and also completely vegan.
 

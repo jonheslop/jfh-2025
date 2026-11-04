@@ -2,10 +2,10 @@
 
 import cloudflare from "@astrojs/cloudflare";
 import { satteri } from "@astrojs/markdown-satteri";
-import mdx from "@astrojs/mdx";
 import tailwindcss from "@tailwindcss/vite";
 import varlockAstroIntegration from "@varlock/astro-integration";
 import { defineConfig, fontProviders } from "astro/config";
+import { figureCaptions } from "./src/plugins/figure-captions.mjs";
 
 // https://astro.build/config
 export default defineConfig({
@@ -46,7 +46,8 @@ export default defineConfig({
   markdown: {
     processor: satteri({
       features: { directive: true },
+      hastPlugins: [figureCaptions()],
     }),
   },
-  integrations: [mdx(), varlockAstroIntegration()],
+  integrations: [varlockAstroIntegration()],
 });

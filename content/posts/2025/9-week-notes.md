@@ -25,8 +25,7 @@ I’ve added the ability (for just me) to login to the site with Github OAuth an
 
 # Eager beaver
 
-I loved [this Guardian article](https://www.theguardian.com/environment/2025/feb/28/ultimate-bringers-of-life-cornwall-farmer-beavers-stop-flooding
-) about a cattle farmer and his beavers, it really is quite remarkable how much good two rodents can do, I am beaver-pilled!
+I loved [this Guardian article](https://www.theguardian.com/environment/2025/feb/28/ultimate-bringers-of-life-cornwall-farmer-beavers-stop-flooding) about a cattle farmer and his beavers, it really is quite remarkable how much good two rodents can do, I am beaver-pilled!
 
 # Spring tide
 

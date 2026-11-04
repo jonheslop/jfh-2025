@@ -7,7 +7,8 @@ description: "Six week summer recap"
 Phew it’s been a busy six weeks and so I fell off the wagon posting wise.
 
 ## We moved house
-We moved house and the build up to that was quite stressful. Even though we were in the process for six months our vendors were not ready and didn’t get their documents together until the 24 hours before completion so the exchange only happened the afternoon before we moved. Our buyers weren’t very happy about that. 
+
+We moved house and the build up to that was quite stressful. Even though we were in the process for six months our vendors were not ready and didn’t get their documents together until the 24 hours before completion so the exchange only happened the afternoon before we moved. Our buyers weren’t very happy about that.
 
 ![Me waving bye to our old house](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/IMG_5467/medium "caption")
 
@@ -27,7 +28,7 @@ The new house is going to be such a journey that I’ve set up a little website 
 
 ## Fforest Gather
 
-We moved on a Wednesday and on the Sunday went to Fforest for a week for Gather. It was really great to take a beat and catch up with everyone. It was still very warm in Wales, I’ve never seen the fields so dry but the evenings were much cooler, making sleeping a lot more comfortable than in London. 
+We moved on a Wednesday and on the Sunday went to Fforest for a week for Gather. It was really great to take a beat and catch up with everyone. It was still very warm in Wales, I’ve never seen the fields so dry but the evenings were much cooler, making sleeping a lot more comfortable than in London.
 
 ## Ithaca in 70mm IMAX
 

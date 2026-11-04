@@ -7,10 +7,7 @@ Went to the BFI IMAX on Wednesday with Dov and Jason to see [Dune: Part Two](htt
 
 On the weekend we went to Hay-on-Wye to stay with our friends, and see their new-ish house. It in an amazing spot looking out across the valley/basin they sit in, with the Wye meandering through. The house is on a big plot, so they’ve got so much space, with lots of nice, BIG, trees and various bushes. There was a big magnolia getting with flowers nearly ready to bust open. They even had a big stream coming down the hillside so there was the constant background noise of rushing water. It was brill!
 
-![The view from the King’s house near
-  Hay-on-Wye](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/a53f5b11-dfed-4ea9-5f65-06507693a600/medium)
-
-<small>The view from our friends house near Hay-on-Wye</small>
+![The view from our friends house near Hay-on-Wye](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/a53f5b11-dfed-4ea9-5f65-06507693a600/medium "caption")
 
 On the Saturday evening we went into town and had dinner and then Richard was playing records at a little pop up event which was a nice way to while away the evening.
 
@@ -18,7 +15,4 @@ On the Saturday evening we went into town and had dinner and then Richard was pl
 
 Stumbled onto [this studio’s site](https://www.studiofeixen.ch/) and [their nice fonts](https://fonts.studiofeixen.ch/) the other day.
 
-![The view from the King’s house near
-  Hay-on-Wye](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/24bf6bff-c154-459b-588a-3ba83b2bf900/medium)
-
-<small>Maude relaxing on the weekend</small>
+![Maude relaxing on the weekend](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/24bf6bff-c154-459b-588a-3ba83b2bf900/medium "caption")

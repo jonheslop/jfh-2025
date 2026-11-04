@@ -9,7 +9,7 @@ const imageObject = z.object({
 });
 
 const stream = defineCollection({
-  loader: glob({ pattern: "**/*.mdx", base: "./content/stream" }),
+  loader: glob({ pattern: "**/*.md", base: "./content/stream" }),
   schema: z.object({
     photo: imageObject.optional(),
     camera: z.string().optional(),
@@ -17,7 +17,7 @@ const stream = defineCollection({
 });
 
 const posts = defineCollection({
-  loader: glob({ pattern: "**/*.mdx", base: "./content/posts" }),
+  loader: glob({ pattern: "**/*.md", base: "./content/posts" }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
@@ -27,7 +27,7 @@ const posts = defineCollection({
 });
 
 const photos = defineCollection({
-  loader: glob({ pattern: "**/*.mdx", base: "./content/photos" }),
+  loader: glob({ pattern: "**/*.md", base: "./content/photos" }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
@@ -38,7 +38,7 @@ const photos = defineCollection({
 });
 
 const links = defineCollection({
-  loader: glob({ pattern: "**/*.mdx", base: "./content/links" }),
+  loader: glob({ pattern: "**/*.md", base: "./content/links" }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),

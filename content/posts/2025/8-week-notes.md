@@ -17,9 +17,7 @@ I’ve still been tinkering a lot with [gif.land](https://gif.land), I’m findi
 
 I’ve added [info pages](https://home.gif.land/info/bravery.gif) for each gif — I mainly did it just so I could make them go full screen which is silly but fun. I even got to use [CSS blend mode stuff](https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode) which is fun in a _it’s 2004 and I’ve just discovered photoshop blend modes_.
 
-[![A screenshot of a gif.land info page](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/c366041c-e795-4b95-8957-fe24b8400300/medium)](https://home.gif.land/info/bravery.gif)
-
-<small>A screenshot of a gif.land info (or permalink) page</small>
+[![A screenshot of a gif.land info (or permalink) page](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/c366041c-e795-4b95-8957-fe24b8400300/medium "caption")](https://home.gif.land/info/bravery.gif)
 
 A friend mis-read gif.land as gilf.land the other day 💀
 
@@ -27,10 +25,6 @@ A friend mis-read gif.land as gilf.land the other day 💀
 
 We got lucky with some incredible weather - and we’d planned to do a big walk with friends along the Pembrokeshire coastal path which was amazing.
 
-<div className="grid grid-cols-2 gap-4 my-8">
-  <figure>![A screenshot of a gif.land info page](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/JFH06052/medium)</figure>
-
-  <figure>![A screenshot of a gif.land info page](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/JFH06078/medium)</figure>
-</div>
+![Walking towards Dinas Head](https://imagedelivery.net/tfgleCjJafHVtd2F4ngDnQ/JFH06078/large "caption")
 
 Signing off, see you next time.

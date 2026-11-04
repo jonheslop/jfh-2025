@@ -1,7 +1,7 @@
 ---
 title: Week 26
 date: 2026-06-28T22:17:02.322Z
-description: More (worse) heatwave, house update and Passivhaus research 
+description: More (worse) heatwave, house update and Passivhaus research
 ---
 
 ## The heat
@@ -26,7 +26,7 @@ We spent the hot evenings at home watching _Widow’s Bay_ this week, I had no i
 
 We’ve always been interested in [Passivhaus](https://en.wikipedia.org/wiki/Passive_house) and the heat this week was quite radicalising. We’re seriously thinking about aiming for the EnerPHit standard for the new house, it will a lot of work but surely worth it? With that in mind Bec spotted an OpenHouse weekend event at a new build Passivhaus in Canonbury so we went there on Saturday with our friend (and architect) Ulf to tour the house and see if we could learn anything.
 
-It’s good hearing about someone else’s experience of it all, this was a house designed by an architect for his mother for her retirement,  it looked single storey but had three bedrooms in the basement and was very impressive. It took _six (6) years_ to get it through planning... insane.
+It’s good hearing about someone else’s experience of it all, this was a house designed by an architect for his mother for her retirement, it looked single storey but had three bedrooms in the basement and was very impressive. It took _six (6) years_ to get it through planning... insane.
 
 ---
 
