@@ -3,17 +3,27 @@ import Layout from "../components/Layout.astro";
 import NowPlaying from "../components/NowPlaying.astro";
 import TopAlbums from "../components/TopAlbums.astro";
 import TopArtists from "../components/TopArtists.astro";
+import { lastfm } from "../utils/lastfm";
 import { formatNumber } from "../utils/string";
 import { dateOptions } from "../utils/types";
 
-const userResponse = await fetch(
-  `http://ws.audioscrobbler.com/2.0/?method=user.getInfo&user=jonheslop&api_key=6908805d396f2a48dcac5ac045452754&format=json`,
-);
-const { user } = await userResponse.json();
-const since = new Date(user.registered.unixtime * 1000).toLocaleDateString(
-  "en-GB",
-  dateOptions,
-);
+type UserInfo = {
+  user: {
+    registered: { unixtime: number };
+    artist_count: string;
+    album_count: string;
+    track_count: string;
+    playcount: string;
+  };
+};
+
+const user = (await lastfm<UserInfo>("user.getInfo"))?.user;
+const since =
+  user &&
+  new Date(user.registered.unixtime * 1000).toLocaleDateString(
+    "en-GB",
+    dateOptions,
+  );
 ---
 
 <Layout title="Listening">
@@ -26,6 +36,7 @@ const since = new Date(user.registered.unixtime * 1000).toLocaleDateString(
       > profile.
     </p>
   </header>
+  {user && (
   <aside class="self-end sm:col-span-2 lg:col-span-6">
     <h5
       class="mb-2 text-sm font-semibold text-white/70 uppercase lg:text-right"
@@ -62,6 +73,7 @@ const since = new Date(user.registered.unixtime * 1000).toLocaleDateString(
       </li>
     </ul>
   </aside>
+  )}
   <div
     class="grid gap-x-8 sm:col-span-2 sm:grid-cols-2 lg:col-span-10 lg:col-start-3 lg:grid-cols-10"
   >

@@ -1,24 +1,44 @@
 ---
 import { Image } from "astro:assets";
+import { lastfm } from "../utils/lastfm";
 
-const tracksResponse = await fetch(
-  "http://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=jonheslop&api_key=6908805d396f2a48dcac5ac045452754&limit=1&format=json",
-);
-const tracks = await tracksResponse.json();
-const { image, name, artist, album, url } = tracks.recenttracks.track[0];
+type RecentTracks = {
+  recenttracks: {
+    track: {
+      image: { "#text": string }[];
+      name: string;
+      url: string;
+      artist: { "#text": string };
+      album: { "#text": string };
+    }[];
+  };
+};
+
+const tracks = await lastfm<RecentTracks>("user.getrecenttracks", {
+  limit: 1,
+});
+const track = tracks?.recenttracks?.track?.[0];
 ---
 
-<div class="grid grid-cols-2 gap-4 lg:grid-cols-1 lg:gap-0">
-  <Image
-    alt={name}
-    class="rounded-xs border-2 mix-blend-luminosity hover:mix-blend-normal"
-    height={300}
-    src={image[3]["#text"]}
-    width={300}
-  />
-  <div class="mt-1.5 flex flex-col gap-1.5 text-sm leading-tight text-balance">
-    <a class="link block italic" href={url} >{name}</a>
-    <span class="block">{album["#text"]}</span>
-    {artist["#text"]}
-  </div>
-</div>
+{
+  track ? (
+    <div class="grid grid-cols-2 gap-4 lg:grid-cols-1 lg:gap-0">
+      <Image
+        alt={track.name}
+        class="rounded-xs border-2 mix-blend-luminosity hover:mix-blend-normal"
+        height={300}
+        src={track.image[3]["#text"]}
+        width={300}
+      />
+      <div class="mt-1.5 flex flex-col gap-1.5 text-sm leading-tight text-balance">
+        <a class="link block italic" href={track.url}>
+          {track.name}
+        </a>
+        <span class="block">{track.album["#text"]}</span>
+        {track.artist["#text"]}
+      </div>
+    </div>
+  ) : (
+    <p class="text-sm text-white/70">Unavailable right now.</p>
+  )
+}

@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import { lastfm } from "../utils/lastfm";
 
 type Albums = {
   topalbums: {
@@ -16,15 +17,20 @@ type Albums = {
   };
 };
 
-const albumsResponse = await fetch(
-  "http://ws.audioscrobbler.com/2.0/?method=user.gettopalbums&user=jonheslop&period=1month&limit=3&api_key=6908805d396f2a48dcac5ac045452754&format=json",
-);
-const albums: Albums = await albumsResponse.json();
+const albums = await lastfm<Albums>("user.gettopalbums", {
+  period: "1month",
+  limit: 3,
+});
+const topAlbums = albums?.topalbums?.album ?? [];
 ---
 
 {
-  
-  albums.topalbums?.album.map((album) => (
+  topAlbums.length === 0 && (
+    <p class="col-span-3 text-sm text-white/70">Unavailable right now.</p>
+  )
+}
+{
+  topAlbums.map((album) => (
     <div>
       <Image
         alt={album.name}

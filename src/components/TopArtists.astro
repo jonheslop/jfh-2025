@@ -1,4 +1,6 @@
 ---
+import { lastfm } from "../utils/lastfm";
+
 type Artists = {
   topartists: {
     artist: {
@@ -12,17 +14,21 @@ type Artists = {
   };
 };
 
-const artistResponse = await fetch(
-  "http://ws.audioscrobbler.com/2.0/?method=user.gettopartists&user=jonheslop&period=1month&limit=5&api_key=6908805d396f2a48dcac5ac045452754&format=json",
-);
-const artists: Artists = await artistResponse.json();
-
-const mostPlayedArtistCount = artists.topartists?.artist[0].playcount;
+const artists = await lastfm<Artists>("user.gettopartists", {
+  period: "1month",
+  limit: 5,
+});
+const topArtists = artists?.topartists?.artist ?? [];
+const mostPlayedArtistCount = topArtists[0]?.playcount;
 ---
 
 {
-  
-  artists.topartists?.artist.map((artist) => (
+  topArtists.length === 0 && (
+    <p class="text-sm text-white/70">Unavailable right now.</p>
+  )
+}
+{
+  topArtists.map((artist) => (
     <>
       <div class="flex justify-between gap-1 text-sm leading-tight text-balance">
         <a class="link italic" href={artist.url}>
