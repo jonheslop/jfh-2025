@@ -3,7 +3,6 @@
 import cloudflare from "@astrojs/cloudflare";
 import { satteri } from "@astrojs/markdown-satteri";
 import tailwindcss from "@tailwindcss/vite";
-import varlockAstroIntegration from "@varlock/astro-integration";
 import { defineConfig, fontProviders } from "astro/config";
 import { figureCaptions } from "./src/plugins/figure-captions.mjs";
 
@@ -49,5 +48,4 @@ export default defineConfig({
       hastPlugins: [figureCaptions()],
     }),
   },
-  integrations: [varlockAstroIntegration()],
 });
