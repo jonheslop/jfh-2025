@@ -17,7 +17,11 @@ Cloudflare configuration lives in `cloudflare.config.ts`. The adapter generates
 its worker and static asset output at build time. To validate a deployment
 without uploading it, run `bun run deploy --dry-run`.
 
-If Cloudflare Workers Builds is configured with a Wrangler deploy command,
-change it to `bun run deploy` when switching to this configuration. If CI already
-runs the build step, use `bun run deploy --prebuilt` to deploy the existing
-Cloudflare Build Output instead of rebuilding.
+Cloudflare Workers Builds keeps its commands in the dashboard, under the Worker's
+Settings > Build, not in this repo. They should be:
+
+- Build command: `bun run build`
+- Deploy command (production branch): `bunx cf deploy --prebuilt`
+- Preview command (other branches): `bunx cf workers versions create --prebuilt`
+
+`--prebuilt` uploads the output of the build step instead of building again.
